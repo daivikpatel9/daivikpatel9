@@ -1,0 +1,10 @@
+// Cloudflare settings: publish this repository as a plain static site.
+// GitHub Pages ignores this file.
+{
+  "name": "daivikpatel9",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}
